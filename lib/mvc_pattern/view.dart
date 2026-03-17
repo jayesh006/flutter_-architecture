@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_architectures/mcv_pattern/controller.dart';
-
+import 'controller.dart';
 import 'model.dart';
 
 

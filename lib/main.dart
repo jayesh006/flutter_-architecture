@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_architectures/mcv_pattern/view.dart';
+import 'mvc_pattern/view.dart';
+
 
 void main() {
   runApp(const MyApp());
